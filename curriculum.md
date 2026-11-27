@@ -9,6 +9,18 @@ permalink: /CV/
 
 ---
 
+### *A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars*
+[arXiv:2610.29887](https://arxiv.org/abs/2610.29887)
+
+In this work we presented the UV-to-optical spectrum of COLA1, taken by the JWST program \# 7722 (PIs: Torralba \& Matthee). The UV is dominated by a population of young very massive stars and shows high nitrogen enrichment, while the optical presents the signposts of a Little Red Dot (LRD). We speculate that COLA1 is a rare snapshot of the early stages of an LRD, being born amidst a dense star cluster. This system will naturally evolve into a typical V-shaped LRD.
+
+
+<p align="center">
+<img src="/assets/images/COLA1_LRD_paper_img.jpg" alt="Spectrum of COLA1 compared with a stellar model and, evolved by 5 Myr, with the Little Red Dot stack" width="100%"/>
+</p>
+
+---
+
 ### *A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7*
 [arXiv:2603.28335](https://arxiv.org/abs/2603.28335)
 
