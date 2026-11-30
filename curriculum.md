@@ -12,7 +12,7 @@ permalink: /CV/
 ### *A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars*
 [arXiv:2610.29887](https://arxiv.org/abs/2610.29887)
 
-In this work we presented the UV-to-optical spectrum of COLA1, taken by the JWST program \# 7722 (PIs: Torralba \& Matthee). The UV is dominated by a population of young very massive stars and shows high nitrogen enrichment, while the optical presents the signposts of a Little Red Dot (LRD). We speculate that COLA1 is a rare snapshot of the early stages of an LRD, being born amidst a dense star cluster. This system will naturally evolve into a typical V-shaped LRD.
+In this work we presented the UV-to-optical spectrum of COLA1, taken by the JWST program \# 7722 (PIs: Torralba & Matthee). The UV is dominated by a population of young very massive stars and shows high nitrogen enrichment, while the optical presents the signposts of a Little Red Dot (LRD). We speculate that COLA1 is a rare snapshot of the early stages of an LRD, being born amidst a dense star cluster. This system will naturally evolve into a typical V-shaped LRD.
 
 
 <p align="center">
@@ -55,7 +55,7 @@ Using data from the VLT/MUSE spectrometer, we studied the Lyman-alpha extended e
 ---
 
 ## Find my full list of publications here:
-- [NASA/ADS](https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&q=author%3A(%22Torralba-Torregrosa%2C%20Alberto%22%20OR%20%22Torralba%2C%20Alberto%22)&sort=date%20desc%2C%20bibcode%20desc&p_=0)
+- [SciX](https://scixplorer.org/search?p=1&q=orcid%3A0000-0001-5586-6950&sort=date+desc&d=astrophysics)
 - [ORCiD](https://orcid.org/0000-0001-5586-6950)
 
 <!--
