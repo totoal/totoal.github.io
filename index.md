@@ -21,12 +21,6 @@ My research focuses on observational extragalactic astrophysics, with an emphasi
 
 Outside of science, I’m passionate about movies and love going to the cinema whenever I can. In my free time, I also play electric guitar and bass.
 
-## Selected papers
-
-- [A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars](https://arxiv.org/abs/2610.29887) (2026)
-- [A Black Hole Star at Cosmic Noon](https://arxiv.org/abs/2603.28335) (2026)
-- [The warm outer layer of a Little Red Dot](https://arxiv.org/abs/2510.00103) (2026)
-
 [More about my work](/CV/) · [Download my CV (PDF)](/assets/docs/Alberto_Torralba_CV.pdf)
 
 ## Connect with me
