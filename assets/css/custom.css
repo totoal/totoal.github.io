@@ -1,0 +1,31 @@
+/* Home page: photo beside the bio, stacked on small screens */
+.about-photo {
+  float: right;
+  width: 250px;
+  height: auto;
+  margin: 0.5rem 0 1.5rem 2rem;
+  border-radius: 8px;
+}
+
+.contact-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.contact-list i {
+  width: 1.5em;
+}
+
+.paper-meta {
+  color: #666;
+  font-size: 0.9em;
+}
+
+@media (max-width: 767px) {
+  .about-photo {
+    float: none;
+    display: block;
+    width: 200px;
+    margin: 0 auto 1.5rem;
+  }
+}

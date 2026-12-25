@@ -3,6 +3,7 @@ layout: page
 title: "Blog"
 share-title: "Alberto Torralba - Blog"
 permalink: /blog/
+published: false  # remove this line to put the blog online
 ---
 
 # Blog

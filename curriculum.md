@@ -2,18 +2,21 @@
 layout: page
 title: "My work"
 share-title: "Alberto Torralba - My work"
+share-description: "Highlighted publications by Alberto Torralba on Little Red Dots, young galaxies and early black hole growth."
+share-img: "/assets/images/share.jpg"
+css: "/assets/css/custom.css"
 permalink: /CV/
 ---
 
-# Highlighted Publications
+## Highlighted publications
 
 ---
 
 ### *A Little Red Dot emerging from a nitrogen-rich UV-luminous galaxy with Very Massive Stars*
-[arXiv:2610.29887](https://arxiv.org/abs/2610.29887)
 
-In this work we presented the UV-to-optical spectrum of COLA1, taken by the JWST program \# 7722 (PIs: Torralba & Matthee). The UV is dominated by a population of young very massive stars and shows high nitrogen enrichment, while the optical presents the signposts of a Little Red Dot (LRD). We speculate that COLA1 is a rare snapshot of the early stages of an LRD, being born amidst a dense star cluster. This system will naturally evolve into a typical V-shaped LRD.
+<p class="paper-meta">Torralba, Matthee, Marques-Chaves, et al. (2026) · Submitted to A&amp;A · <a href="https://arxiv.org/abs/2610.29887">arXiv:2610.29887</a></p>
 
+New JWST spectra of the galaxy COLA1 (program 7722, PIs: Torralba & Matthee) show very massive young stars and high nitrogen enrichment in the UV, and the signposts of a Little Red Dot (LRD) in the optical. We speculate that COLA1 is a rare snapshot of an LRD being born in a dense star cluster, which may evolve into a typical V-shaped LRD.
 
 <p align="center">
 <img src="/assets/images/COLA1_LRD_paper_img.jpg" alt="Spectrum of COLA1 compared with a stellar model and, evolved by 5 Myr, with the Little Red Dot stack" width="100%"/>
@@ -22,9 +25,10 @@ In this work we presented the UV-to-optical spectrum of COLA1, taken by the JWST
 ---
 
 ### *A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7*
-[arXiv:2603.28335](https://arxiv.org/abs/2603.28335)
 
-We presented a newly discovered Little Red Dot with an extreme Balmer break, comparable to the strongest found so far, at a redshift of z=1.731. We confirmed the redshift via VLT/X-Shooter spectroscopy of the H-alpha line. I had the amazing opportunity to carry out these observations at Paranal (Chile) in person, and this paper was the result of that.
+<p class="paper-meta">Torralba, Matthee, Weibel, et al. (2026) · Accepted in ApJL · <a href="https://arxiv.org/abs/2603.28335">arXiv:2603.28335</a></p>
+
+We discovered a Little Red Dot at z = 1.73 with one of the strongest Balmer breaks found so far, and confirmed its distance with VLT/X-Shooter spectroscopy. I had the amazing opportunity to carry out these observations in person at Paranal (Chile).
 
 <p align="center">
 <img src="/assets/images/PAN-BHS.jpg" alt="Photometry of the extreme Little Red Dot PAN-BH*-1" width="100%"/>
@@ -33,20 +37,22 @@ We presented a newly discovered Little Red Dot with an extreme Balmer break, com
 ---
 
 ### *The warm outer layer of a Little Red Dot as the source of [Fe&nbsp;II] and collisional Balmer lines with scattering wings*
-[arXiv:2510.00103](https://arxiv.org/abs/2510.00103)
 
-We investigated the high-resolution rest-frame optical spectrum of GN-9771, a luminous Little Red Dot at z = 5.5, and found a forest of [Fe II] emission lines and multiple He I lines. We discuss that the [Fe II] forest emerges from a warm (~7000 K) outer layer of the dense-gas envelope. In this layer, collisional processes shape the unusual Balmer lines (H-alpha, H-beta etc.), and the strong Balmer break arises.
+<p class="paper-meta">Torralba, Matthee, Pezzulli, et al. (2026) · <a href="https://doi.org/10.1051/0004-6361/202557537">A&amp;A 707, A75</a> · <a href="https://arxiv.org/abs/2510.00103">arXiv:2510.00103</a></p>
+
+In the spectrum of GN-9771, a luminous Little Red Dot at z = 5.5, we found a forest of [Fe&nbsp;II] emission lines. We argue that they come from a warm (~7000 K) outer layer of the dense gas envelope, which also shapes the unusual hydrogen lines and the strong Balmer break.
 
 <p align="center">
-<img src="/assets/images/GN9771_paper_img.jpg" alt="Multiple emission lines of A Little Red Dot" width="100%"/>
+<img src="/assets/images/GN9771_paper_img.jpg" alt="Multiple emission lines of a Little Red Dot" width="100%"/>
 </p>
 
 ---
 
-### *A weak Lyα halo for an extremely bright Little Red Dot. Indications of enshrouded SMBH growth*
-[arXiv:2505.09542](https://arxiv.org/abs/2505.09542)
+### *A weak Lyα halo for an extremely bright Little Red Dot: Indications of enshrouded SMBH growth*
 
-Using data from the VLT/MUSE spectrometer, we studied the Lyman-alpha extended emission of the most luminous Little Red Dot known to the date of publication: *The Monster*, at z = 4.46. We found that the Lyman-alpha halo of this object is very weak in comparison to those of quasars with similar H-alpha luminosities. This result suggests that little ionizing radiation is escaping from the LRD's central engine, which may be enshrouded by a dense-gas envelope with a high covering factor.
+<p class="paper-meta">Torralba, Matthee, Pezzulli, et al. (2026) · <a href="https://doi.org/10.1051/0004-6361/202555596">A&amp;A 705, A147</a> · <a href="https://arxiv.org/abs/2505.09542">arXiv:2505.09542</a></p>
+
+With VLT/MUSE, we studied the Lyman-alpha emission around *The Monster* (z = 4.46), the most luminous Little Red Dot known at the time of publication. Its halo is much weaker than those of similarly luminous quasars, suggesting that dense gas around the black hole lets little ionizing radiation escape.
 
 <p align="center">
 <img src="/assets/images/monster_paper_img.jpg" alt="Lyman-alpha and H-alpha profiles of a Little Red Dot" width="70%"/>
@@ -54,12 +60,6 @@ Using data from the VLT/MUSE spectrometer, we studied the Lyman-alpha extended e
 
 ---
 
-## Find my full list of publications here:
+## Full list of publications
 - [SciX](https://scixplorer.org/search?p=1&q=orcid%3A0000-0001-5586-6950&sort=date+desc&d=astrophysics)
-- [ORCiD](https://orcid.org/0000-0001-5586-6950)
-
-<!--
-## Find my full CV [here](https://drive.google.com/file/d/1V4SxugC595U26GydX_Lhp0xU5LxCNabK/preview)
-<iframe src="https://drive.google.com/file/d/1V4SxugC595U26GydX_Lhp0xU5LxCNabK/preview" width="100%" height="600px"></iframe>
--->
-
+- [ORCID](https://orcid.org/0000-0001-5586-6950)
