@@ -21,7 +21,7 @@ My research focuses on observational extragalactic astrophysics, with an emphasi
 
 Outside of science, I’m passionate about movies and love going to the cinema whenever I can. In my free time, I also play electric guitar and bass.
 
-[More about my work](/CV/) · [Download my CV (PDF)](/assets/docs/Alberto_Torralba_CV.pdf)
+[More about my work](/CV/)
 
 ## Connect with me
 
