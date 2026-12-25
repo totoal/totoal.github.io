@@ -27,7 +27,7 @@ Outside of science, I’m passionate about movies and love going to the cinema w
 - [A Black Hole Star at Cosmic Noon](https://arxiv.org/abs/2603.28335) (2026)
 - [The warm outer layer of a Little Red Dot](https://arxiv.org/abs/2510.00103) (2026)
 
-[More about my work](/CV/)
+[More about my work](/CV/) · [Download my CV (PDF)](/assets/docs/Alberto_Torralba_CV.pdf)
 
 ## Connect with me
 

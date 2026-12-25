@@ -8,6 +8,8 @@ css: "/assets/css/custom.css"
 permalink: /CV/
 ---
 
+<p><i class="fas fa-file-pdf" aria-hidden="true"></i> <a href="/assets/docs/Alberto_Torralba_CV.pdf">Download my full CV (PDF)</a></p>
+
 ## Highlighted publications
 
 ---
@@ -26,7 +28,7 @@ New JWST spectra of the galaxy COLA1 (program 7722, PIs: Torralba & Matthee) sho
 
 ### *A Black Hole Star at Cosmic Noon: Extreme Balmer break, photospheric continuum, and broad absorption by thick winds in a Little Red Dot at z=1.7*
 
-<p class="paper-meta">Torralba, Matthee, Weibel, et al. (2026) · Accepted in ApJL · <a href="https://arxiv.org/abs/2603.28335">arXiv:2603.28335</a></p>
+<p class="paper-meta">Torralba, Matthee, Weibel, et al. (2026) · <a href="https://doi.org/10.3847/2041-8213/ae7bfd">ApJL 1005, L37</a> · <a href="https://arxiv.org/abs/2603.28335">arXiv:2603.28335</a></p>
 
 We discovered a Little Red Dot at z = 1.73 with one of the strongest Balmer breaks found so far, and confirmed its distance with VLT/X-Shooter spectroscopy. I had the amazing opportunity to carry out these observations in person at Paranal (Chile).
 
