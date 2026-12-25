@@ -26,7 +26,7 @@ Outside of science, I’m passionate about movies and love going to the cinema w
 ## Connect with me
 
 <ul class="contact-list">
-  <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:alberto.torralba@ista.ac.at">alberto.torralba@ista.ac.at</a></li>
+  <li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:atorralba.astro@gmail.com">atorralba.astro@gmail.com</a></li>
   <li><i class="fab fa-orcid" aria-hidden="true"></i> <a href="https://orcid.org/0000-0001-5586-6950">ORCID: 0000-0001-5586-6950</a></li>
   <li><i class="fab fa-github" aria-hidden="true"></i> <a href="https://github.com/totoal">GitHub: totoal</a></li>
 </ul>
