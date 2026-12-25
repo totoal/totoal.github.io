@@ -1,0 +1,97 @@
+# Rebuilds assets/docs/Alberto_Torralba_CV.pdf when the private CV repository
+# (synced from Overleaf) has changed. Runs daily, or by hand from the Actions tab.
+#
+# Needs the secret CV_DEPLOY_KEY: the private half of a read-only deploy key of
+# totoal/Alberto_Torralba_CV.
+#
+# Logs of this repository are public, so the LaTeX output is not printed.
+name: Update CV
+
+on:
+  schedule:
+    - cron: "17 3 * * *"  # every day at 03:17 UTC
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Rebuild even if the CV has not changed
+        type: boolean
+        default: false
+
+permissions:
+  contents: write  # commit the new PDF
+  pages: write     # ask GitHub Pages to rebuild the site
+
+concurrency:
+  group: update-cv
+
+jobs:
+  update-cv:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PDF: assets/docs/Alberto_Torralba_CV.pdf
+      STAMP: assets/docs/.cv-source  # CV commit the current PDF was built from
+      FORCE: ${{ inputs.force || false }}
+    steps:
+      - name: Get the website
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+
+      - name: Get the CV source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          repository: totoal/Alberto_Torralba_CV
+          ssh-key: ${{ secrets.CV_DEPLOY_KEY }}
+          path: .cv-build
+          persist-credentials: false
+
+      - name: Check whether the CV has changed
+        id: check
+        run: |
+          new=$(git -C .cv-build rev-parse HEAD)
+          old=$(cat "$STAMP" 2>/dev/null || true)
+          if [ "$new" != "$old" ] || [ "$FORCE" = "true" ]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+            echo "The CV will be rebuilt."
+          else
+            echo "build=false" >> "$GITHUB_OUTPUT"
+            echo "The CV has not changed."
+          fi
+          echo "commit=$new" >> "$GITHUB_OUTPUT"
+
+      - name: Install LaTeX
+        if: steps.check.outputs.build == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            latexmk biber lmodern texlive-latex-extra texlive-fonts-recommended \
+            texlive-fonts-extra texlive-bibtex-extra > /dev/null
+
+      - name: Build the PDF
+        if: steps.check.outputs.build == 'true'
+        working-directory: .cv-build
+        run: |
+          if ! latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex > build.log 2>&1; then
+            echo "::error::The CV did not compile, so the website keeps the current PDF."
+            grep -m 5 '^!' build.log || true
+            exit 1
+          fi
+
+      - name: Publish the PDF
+        if: steps.check.outputs.build == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CV_COMMIT: ${{ steps.check.outputs.commit }}
+        run: |
+          cp .cv-build/main.pdf "$PDF"
+          echo "$CV_COMMIT" > "$STAMP"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$PDF" "$STAMP"
+          if git diff --cached --quiet; then
+            echo "Nothing to publish."
+            exit 0
+          fi
+          git commit -q -m "Update CV PDF"
+          git push -q
+          # Commits made with the workflow token do not start a Pages build
+          gh api --silent -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
