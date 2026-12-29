@@ -29,3 +29,20 @@
     margin: 0 auto 1.5rem;
   }
 }
+
+/* CV page: embedded PDF, hidden on phones, where browsers often cannot show it */
+.cv-download {
+  text-align: center;
+}
+
+.cv-viewer {
+  width: 100%;
+  height: 90vh;
+  border: 1px solid #ddd;
+}
+
+@media (max-width: 767px) {
+  .cv-viewer {
+    display: none;
+  }
+}

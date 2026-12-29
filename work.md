@@ -5,10 +5,8 @@ share-title: "Alberto Torralba - My work"
 share-description: "Highlighted publications by Alberto Torralba on Little Red Dots, young galaxies and early black hole growth."
 share-img: "/assets/images/share.jpg"
 css: "/assets/css/custom.css"
-permalink: /CV/
+permalink: /work/
 ---
-
-<p><i class="fas fa-file-pdf" aria-hidden="true"></i> <a href="/assets/docs/Alberto_Torralba_CV.pdf">Download my full CV (PDF)</a></p>
 
 ## Highlighted publications
 

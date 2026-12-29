@@ -21,7 +21,7 @@ My research focuses on observational extragalactic astrophysics, with an emphasi
 
 Outside of science, I’m passionate about movies and love going to the cinema whenever I can. In my free time, I also play electric guitar and bass.
 
-[More about my work](/CV/)
+[More about my work](/work/)
 
 ## Connect with me
 

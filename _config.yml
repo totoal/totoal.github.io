@@ -33,7 +33,8 @@ remote_theme: daattali/beautiful-jekyll@6.0.1
 # Navigation bar links
 navbar-links:
   Home: "/"
-  My Work: "CV"
+  My Work: "work"
+  CV: "CV"
   "⠀⠀⠀⠀": "homer"  # invisible easter egg link (Braille blank chars)
   
 # Image to show in the navigation bar - works best with a square image
